@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Subjects Hub – Choose between the Cloud Computing Digital Library and the preserved Data Science Digital Library.">
+  <title>Subjects – Cloud Computing Digital Library</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+
+<body>
+
+  <!-- Christmas Lights -->
+  <div class="christmas-lights">
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+  </div>
+
+  <!-- Page Load Overlay -->
+  <div id="page-load-overlay" class="page-load-overlay">
+    <span class="wand-icon">📚✨</span>
+  </div>
+
+  <!-- Background -->
+  <div id="magical-bg"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-badge" aria-hidden="true">☁️</span>
+      Digital Library
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cloud-computing.html">Cloud Computing</a></li>
+      <li class="nav-dropdown">
+        <a href="subjects.html" class="dropdown-trigger active">
+          Subjects <span class="dropdown-arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="cloud-computing.html"><span>☁️ Cloud Computing</span><span class="dropdown-tag">New</span></a></li>
+          <li><a href="data-science/index.html"><span>📊 Data Science</span><span class="dropdown-tag archive">Archive</span></a></li>
+        </ul>
+      </li>
+      <li><a href="hackathon.html">Hackathon</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills Learn</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <a href="about.html" class="nav-profile-pic" title="About Me">
+      <img src="images/KALYAN.jpeg" alt="P. Kalyan Ram" id="nav-profile-img" style="display:block;">
+      <span id="nav-profile-emoji" style="display:none;">👤</span>
+    </a>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>📚 Subjects Portal</h1>
+    <p>"Two dimensions, one library — step through either gate."</p>
+    <div class="divider"><span>⚡</span></div>
+  </section>
+
+  <!-- Subjects Content -->
+  <div class="modules-container">
+    <div class="subjects-hub-grid">
+
+      <!-- Cloud Computing Card -->
+      <article class="subject-portal-card reveal">
+        <div>
+          <div class="portal-header">
+            <span class="portal-icon">☁️</span>
+            <span class="portal-badge">Active Subject</span>
+          </div>
+          <h2 style="margin-top: 0.9rem;">Cloud Computing</h2>
+          <p style="margin-top: 0.6rem;">
+            Explore cloud architecture, virtualization, containers, AWS/Azure/GCP services, serverless computing,
+            DevOps workflows, syllabus modules, and hands-on resources.
+          </p>
+          <div class="portal-highlights" style="margin-top: 1rem;">
+            <span class="skill-tag">IaaS / PaaS / SaaS</span>
+            <span class="skill-tag">Docker & K8s</span>
+            <span class="skill-tag">AWS / Azure / GCP</span>
+            <span class="skill-tag">Serverless</span>
+            <span class="skill-tag">Cloud Security</span>
+          </div>
+        </div>
+        <div class="exp-btn-group" style="margin-top: 0.5rem;">
+          <a href="cloud-computing.html" class="download-btn">☁️ Open Cloud Computing ➜</a>
+        </div>
+      </article>
+
+      <!-- Data Science Archive Card -->
+      <article class="subject-portal-card reveal">
+        <div>
+          <div class="portal-header">
+            <span class="portal-icon">📊</span>
+            <span class="portal-badge preserved">Preserved Original</span>
+          </div>
+          <h2 style="margin-top: 0.9rem;">Data Science</h2>
+          <p style="margin-top: 0.6rem;">
+            Complete archived edition of the original Data Science Digital Library — preserved untouched with all
+            5 modules, 10 lab experiments with live Python runner, tools directory, and resources.
+          </p>
+          <div class="portal-highlights" style="margin-top: 1rem;">
+            <span class="skill-tag">5 Modules (PDFs)</span>
+            <span class="skill-tag">10 Lab Programs</span>
+            <span class="skill-tag">Pyodide Python</span>
+            <span class="skill-tag">DS Tools</span>
+            <span class="skill-tag">Resources</span>
+          </div>
+        </div>
+        <div class="exp-btn-group" style="margin-top: 0.5rem;">
+          <a href="data-science/index.html" class="exp-view-btn">📊 Open Data Science Library ➜</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><span class="footer-name">P. Kalyan Ram</span> · Cloud Computing – Digital Library</p>
+    <p class="footer-tagline">Crafted from the Upside Down 👾</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

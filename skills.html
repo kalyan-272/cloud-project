@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Skills Learn – Comprehensive Cloud Computing skills, tools, platforms, containers, IaC, security, and observability.">
+  <title>Skills Learn – Cloud Computing Digital Library</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+</head>
+
+<body>
+
+  <!-- Christmas Lights -->
+  <div class="christmas-lights">
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+  </div>
+
+  <!-- Page Load Overlay -->
+  <div id="page-load-overlay" class="page-load-overlay">
+    <span class="wand-icon">🛠️✨</span>
+  </div>
+
+  <!-- Background -->
+  <div id="magical-bg"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-badge" aria-hidden="true">☁️</span>
+      Digital Library
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cloud-computing.html">Cloud Computing</a></li>
+      <li class="nav-dropdown">
+        <a href="subjects.html" class="dropdown-trigger">
+          Subjects <span class="dropdown-arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="cloud-computing.html"><span>☁️ Cloud Computing</span><span class="dropdown-tag">New</span></a></li>
+          <li><a href="data-science/index.html"><span>📊 Data Science</span><span class="dropdown-tag archive">Archive</span></a></li>
+        </ul>
+      </li>
+      <li><a href="hackathon.html">Hackathon</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html" class="active">Skills Learn</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <a href="about.html" class="nav-profile-pic" title="About Me">
+      <img src="images/KALYAN.jpeg" alt="P. Kalyan Ram" id="nav-profile-img" style="display:block;">
+      <span id="nav-profile-emoji" style="display:none;">👤</span>
+    </a>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>🛠️ Cloud Skills Learn</h1>
+    <p>"Every cloud architect needs the right stack in the Upside Down."</p>
+    <div class="divider"><span>⚡</span></div>
+  </section>
+
+  <!-- Tools / Skills Section -->
+  <div class="tools-container">
+
+    <!-- Filter & Search Bar -->
+    <div class="tools-filter-bar reveal">
+      <input type="text" class="tools-search" id="tools-search" placeholder="🔍  Search cloud skills by name, description, or role…">
+      <div class="filter-chips">
+        <button class="filter-chip active" data-role="all">All</button>
+        <button class="filter-chip" data-role="cloud architect">Cloud Architect</button>
+        <button class="filter-chip" data-role="devops engineer">DevOps Engineer</button>
+        <button class="filter-chip" data-role="sre engineer">SRE Engineer</button>
+        <button class="filter-chip" data-role="cloud security">Cloud Security</button>
+        <button class="filter-chip" data-role="platform engineer">Platform Engineer</button>
+        <button class="filter-chip" data-role="cloud developer">Cloud Developer</button>
+      </div>
+    </div>
+
+    <!-- ===== CLOUD PLATFORMS ===== -->
+    <section class="tool-category reveal" id="cat-platforms">
+      <h2>☁️ Cloud Providers & Edge Platforms</h2>
+      <div class="card-grid">
+        <div class="tool-card" data-name="Amazon Web Services AWS" data-roles="cloud architect, devops engineer, cloud security, cloud developer">
+          <h3>🌐 Amazon Web Services (AWS)</h3>
+          <p class="tool-desc">Core IaaS/PaaS platform including EC2, S3, VPC, IAM, RDS, Lambda, ECS, and CloudWatch for resilient cloud workloads.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Microsoft Azure" data-roles="cloud architect, devops engineer, cloud security">
+          <h3>🔷 Microsoft Azure</h3>
+          <p class="tool-desc">Enterprise cloud ecosystem featuring Azure VMs, AKS, Azure Functions, Entra ID, and hybrid cloud integration.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+            <span class="role-tag cloud-security">Cloud Security</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Google Cloud Platform GCP" data-roles="cloud architect, platform engineer, cloud developer">
+          <h3>🛰️ Google Cloud (GCP)</h3>
+          <p class="tool-desc">Kubernetes-first cloud with GKE, Cloud Run, BigQuery, Cloud Storage, and global software-defined networking.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Cloudflare Edge Workers" data-roles="cloud developer, cloud security, sre engineer">
+          <h3>⚡ Cloudflare & Edge</h3>
+          <p class="tool-desc">Global CDN, DNS, DDoS protection, WAF rules, and serverless Edge Workers running close to users.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-security">Cloud Security</span>
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTAINERS & ORCHESTRATION ===== -->
+    <section class="tool-category reveal" id="cat-containers">
+      <h2>🐳 Containers & Orchestration</h2>
+      <div class="card-grid">
+        <div class="tool-card" data-name="Docker" data-roles="devops engineer, platform engineer, cloud developer">
+          <h3>🐳 Docker</h3>
+          <p class="tool-desc">Build lightweight, portable container images with multi-stage Dockerfiles, Compose stacks, and isolated networks.</p>
+          <div class="tool-roles">
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Kubernetes" data-roles="platform engineer, sre engineer, devops engineer, cloud architect">
+          <h3>☸️ Kubernetes (K8s)</h3>
+          <p class="tool-desc">Automated container scheduling, self-healing pods, Horizontal Pod Autoscaling, Ingress routing, and ConfigMaps.</p>
+          <div class="tool-roles">
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+            <span class="role-tag sre-engineer">SRE Engineer</span>
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Helm" data-roles="platform engineer, devops engineer">
+          <h3>⛵ Helm</h3>
+          <p class="tool-desc">Package manager for Kubernetes charts to version, template, and roll back complex microservice releases.</p>
+          <div class="tool-roles">
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INFRASTRUCTURE AS CODE & CI/CD ===== -->
+    <section class="tool-category reveal" id="cat-iac">
+      <h2>⚙️ Infrastructure as Code & CI/CD</h2>
+      <div class="card-grid">
+        <div class="tool-card" data-name="Terraform" data-roles="cloud architect, devops engineer, platform engineer">
+          <h3>🏗️ Terraform</h3>
+          <p class="tool-desc">Declarative Infrastructure as Code to provision reproducible VPCs, clusters, and IAM policies across cloud providers.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="GitHub Actions" data-roles="devops engineer, cloud developer, sre engineer">
+          <h3>🔄 GitHub Actions</h3>
+          <p class="tool-desc">Automated CI/CD pipelines for linting, container image builds, security scanning, and cloud deployments.</p>
+          <div class="tool-roles">
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Ansible" data-roles="devops engineer, sre engineer">
+          <h3>📜 Ansible</h3>
+          <p class="tool-desc">Agentless configuration management and server provisioning using declarative YAML playbooks.</p>
+          <div class="tool-roles">
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+            <span class="role-tag sre-engineer">SRE Engineer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="ArgoCD GitOps" data-roles="platform engineer, devops engineer">
+          <h3>🐙 ArgoCD (GitOps)</h3>
+          <p class="tool-desc">Declarative GitOps continuous delivery controller syncing Git repositories directly to Kubernetes clusters.</p>
+          <div class="tool-roles">
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECURITY, NETWORKING & OBSERVABILITY ===== -->
+    <section class="tool-category reveal" id="cat-security">
+      <h2>🛡️ Security, Linux & Observability</h2>
+      <div class="card-grid">
+        <div class="tool-card" data-name="Linux Bash Networking" data-roles="devops engineer, sre engineer, cloud security, platform engineer">
+          <h3>🐧 Linux & Bash Scripting</h3>
+          <p class="tool-desc">Process management, systemd, SSH, iptables/DNS debugging, and shell automation for cloud servers.</p>
+          <div class="tool-roles">
+            <span class="role-tag sre-engineer">SRE Engineer</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="IAM Zero Trust Security" data-roles="cloud security, cloud architect">
+          <h3>🔐 IAM & Zero Trust</h3>
+          <p class="tool-desc">Least-privilege roles, OIDC federation, KMS key rotation, security groups, and secrets management.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-security">Cloud Security</span>
+            <span class="role-tag cloud-architect">Cloud Architect</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Prometheus Grafana" data-roles="sre engineer, platform engineer, devops engineer">
+          <h3>📈 Prometheus & Grafana</h3>
+          <p class="tool-desc">Time-series metrics scraping, SLO alerting, and live infrastructure health dashboards.</p>
+          <div class="tool-roles">
+            <span class="role-tag sre-engineer">SRE Engineer</span>
+            <span class="role-tag platform-engineer">Platform Engineer</span>
+          </div>
+        </div>
+        <div class="tool-card" data-name="Python Boto3 Cloud Automation" data-roles="cloud developer, devops engineer, cloud architect">
+          <h3>🐍 Python & Cloud SDKs</h3>
+          <p class="tool-desc">Automating cloud APIs with Boto3, serverless AWS Lambda handlers, and cost-auditing scripts.</p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-developer">Cloud Developer</span>
+            <span class="role-tag devops-engineer">DevOps Engineer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><span class="footer-name">P. Kalyan Ram</span> · Cloud Computing – Digital Library</p>
+    <p class="footer-tagline">Crafted from the Upside Down 👾</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

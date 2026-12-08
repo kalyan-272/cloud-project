@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cloud Computing Core Concepts, Syllabus Modules, and Curated Learning Resources.">
+  <title>Cloud Computing – Digital Library</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+</head>
+
+<body>
+
+  <!-- Christmas Lights -->
+  <div class="christmas-lights">
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+  </div>
+
+  <!-- Page Load Overlay -->
+  <div id="page-load-overlay" class="page-load-overlay">
+    <span class="wand-icon">☁️✨</span>
+  </div>
+
+  <!-- Background -->
+  <div id="magical-bg"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-badge" aria-hidden="true">☁️</span>
+      Digital Library
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cloud-computing.html" class="active">Cloud Computing</a></li>
+      <li class="nav-dropdown">
+        <a href="subjects.html" class="dropdown-trigger">
+          Subjects <span class="dropdown-arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="cloud-computing.html"><span>☁️ Cloud Computing</span><span class="dropdown-tag">New</span></a></li>
+          <li><a href="data-science/index.html"><span>📊 Data Science</span><span class="dropdown-tag archive">Archive</span></a></li>
+        </ul>
+      </li>
+      <li><a href="hackathon.html">Hackathon</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills Learn</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <a href="about.html" class="nav-profile-pic" title="About Me">
+      <img src="images/KALYAN.jpeg" alt="P. Kalyan Ram" id="nav-profile-img" style="display:block;">
+      <span id="nav-profile-emoji" style="display:none;">👤</span>
+    </a>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>☁️ Cloud Computing</h1>
+    <p>"Core concepts, syllabus modules, and cloud documentation — mapped from edge to region."</p>
+    <div class="divider"><span>⚡</span></div>
+  </section>
+
+  <!-- Main Modules & Syllabus -->
+  <div class="experiments-container">
+
+    <!-- Stats Bar -->
+    <div class="experiments-stats reveal">
+      <div class="stat-item">
+        <span class="stat-number">5</span>
+        <span class="stat-label">Syllabus Modules</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">3</span>
+        <span class="stat-label">Service Models</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">Multi-Cloud</span>
+        <span class="stat-label">AWS · Azure · GCP</span>
+      </div>
+    </div>
+
+    <!-- ===== CORE CONCEPTS ===== -->
+    <section class="unit-section reveal" id="core-concepts">
+      <div class="unit-title">
+        <h2>🌐 Core Cloud Concepts</h2>
+        <span class="unit-badge">Foundations</span>
+      </div>
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));">
+        <div class="tool-card">
+          <h3>🧱 IaaS · PaaS · SaaS</h3>
+          <p class="tool-desc">
+            <strong>IaaS</strong> provides virtualized compute, storage, and networking (EC2, Azure VMs).
+            <strong>PaaS</strong> abstracts runtime management (App Engine, Elastic Beanstalk).
+            <strong>SaaS</strong> delivers complete cloud software over the web.
+          </p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-architect">Service Models</span>
+          </div>
+        </div>
+        <div class="tool-card">
+          <h3>🌍 Deployment Topologies</h3>
+          <p class="tool-desc">
+            <strong>Public Cloud</strong> for elastic scale, <strong>Private Cloud</strong> for strict governance,
+            <strong>Hybrid Cloud</strong> linking on-prem to cloud, and <strong>Multi-Cloud</strong> for resilience.
+          </p>
+          <div class="tool-roles">
+            <span class="role-tag devops-engineer">Deployment</span>
+          </div>
+        </div>
+        <div class="tool-card">
+          <h3>⚡ NIST Characteristics</h3>
+          <p class="tool-desc">
+            On-demand self-service, broad network access, resource pooling, rapid elasticity, and measured pay-as-you-go metering.
+          </p>
+          <div class="tool-roles">
+            <span class="role-tag sre-engineer">Architecture</span>
+          </div>
+        </div>
+        <div class="tool-card">
+          <h3>🛡️ Shared Responsibility</h3>
+          <p class="tool-desc">
+            Cloud providers secure <em>of</em> the cloud (physical hardware, hypervisor, regions), while engineers secure
+            <em>in</em> the cloud (IAM, data encryption, OS patches, network rules).
+          </p>
+          <div class="tool-roles">
+            <span class="role-tag cloud-security">Security</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SYLLABUS MODULES ===== -->
+    <section class="unit-section reveal" id="syllabus">
+      <div class="unit-title">
+        <h2>📚 Cloud Computing Syllabus</h2>
+        <span class="unit-badge">5 Modules</span>
+      </div>
+
+      <!-- Module 1 -->
+      <div class="exp-card reveal" id="module-1">
+        <div class="exp-card-header">
+          <div class="exp-card-title-area">
+            <div class="exp-number">1</div>
+            <div class="exp-card-title">Module 1 – Introduction to Cloud Computing & Service Models</div>
+          </div>
+          <span class="status-pill ready">Core Unit</span>
+        </div>
+        <div class="sub-parts">
+          <div class="sub-part"><span class="sub-label">1.1</span><span class="sub-text">Evolution from Grid & Utility Computing to Modern Cloud</span></div>
+          <div class="sub-part"><span class="sub-label">1.2</span><span class="sub-text">NIST Cloud Definition, Regions, Availability Zones & Edge</span></div>
+          <div class="sub-part"><span class="sub-label">1.3</span><span class="sub-text">Service Models: IaaS, PaaS, SaaS & Serverless (FaaS)</span></div>
+          <div class="sub-part"><span class="sub-label">1.4</span><span class="sub-text">Deployment Models: Public, Private, Hybrid & Community Cloud</span></div>
+        </div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="exp-card reveal" id="module-2">
+        <div class="exp-card-header">
+          <div class="exp-card-title-area">
+            <div class="exp-number">2</div>
+            <div class="exp-card-title">Module 2 – Virtualization, Containers & Orchestration</div>
+          </div>
+          <span class="status-pill ready">Core Unit</span>
+        </div>
+        <div class="sub-parts">
+          <div class="sub-part"><span class="sub-label">2.1</span><span class="sub-text">Type-1 & Type-2 Hypervisors, KVM, Xen & VM Lifecycle</span></div>
+          <div class="sub-part"><span class="sub-label">2.2</span><span class="sub-text">CPU, Memory & I/O Virtualization Techniques</span></div>
+          <div class="sub-part"><span class="sub-label">2.3</span><span class="sub-text">Linux Containers, Dockerfiles, Images, Volumes & Compose</span></div>
+          <div class="sub-part"><span class="sub-label">2.4</span><span class="sub-text">Kubernetes Pods, Deployments, Services & Auto-Scaling</span></div>
+        </div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="exp-card reveal" id="module-3">
+        <div class="exp-card-header">
+          <div class="exp-card-title-area">
+            <div class="exp-number">3</div>
+            <div class="exp-card-title">Module 3 – Cloud Storage, Databases & Virtual Networking</div>
+          </div>
+          <span class="status-pill ready">Core Unit</span>
+        </div>
+        <div class="sub-parts">
+          <div class="sub-part"><span class="sub-label">3.1</span><span class="sub-text">Object Storage (S3), Block Storage (EBS) & File Storage (EFS)</span></div>
+          <div class="sub-part"><span class="sub-label">3.2</span><span class="sub-text">Managed Relational (RDS) & Distributed NoSQL (DynamoDB)</span></div>
+          <div class="sub-part"><span class="sub-label">3.3</span><span class="sub-text">Virtual Private Cloud (VPC), Subnets, Route Tables & NAT</span></div>
+          <div class="sub-part"><span class="sub-label">3.4</span><span class="sub-text">Load Balancers (ALB/NLB), CDN (CloudFront) & DNS Routing</span></div>
+        </div>
+      </div>
+
+      <!-- Module 4 -->
+      <div class="exp-card reveal" id="module-4">
+        <div class="exp-card-header">
+          <div class="exp-card-title-area">
+            <div class="exp-number">4</div>
+            <div class="exp-card-title">Module 4 – Serverless, Microservices & Cloud-Native Design</div>
+          </div>
+          <span class="status-pill ready">Core Unit</span>
+        </div>
+        <div class="sub-parts">
+          <div class="sub-part"><span class="sub-label">4.1</span><span class="sub-text">Function-as-a-Service (AWS Lambda, Cloud Functions)</span></div>
+          <div class="sub-part"><span class="sub-label">4.2</span><span class="sub-text">API Gateways, Event Buses, Message Queues (SQS/PubSub)</span></div>
+          <div class="sub-part"><span class="sub-label">4.3</span><span class="sub-text">12-Factor App Principles, Statelessness & Caching</span></div>
+          <div class="sub-part"><span class="sub-label">4.4</span><span class="sub-text">High Availability, Multi-AZ Failover & Disaster Recovery</span></div>
+        </div>
+      </div>
+
+      <!-- Module 5 -->
+      <div class="exp-card reveal" id="module-5">
+        <div class="exp-card-header">
+          <div class="exp-card-title-area">
+            <div class="exp-number">5</div>
+            <div class="exp-card-title">Module 5 – Cloud Security, DevOps & Observability</div>
+          </div>
+          <span class="status-pill ready">Core Unit</span>
+        </div>
+        <div class="sub-parts">
+          <div class="sub-part"><span class="sub-label">5.1</span><span class="sub-text">Identity & Access Management (IAM), RBAC & Least Privilege</span></div>
+          <div class="sub-part"><span class="sub-label">5.2</span><span class="sub-text">Encryption at Rest & in Transit (KMS, TLS, Secrets Manager)</span></div>
+          <div class="sub-part"><span class="sub-label">5.3</span><span class="sub-text">Infrastructure as Code (Terraform) & CI/CD Pipelines</span></div>
+          <div class="sub-part"><span class="sub-label">5.4</span><span class="sub-text">Logging, Metrics, Tracing & FinOps Cost Optimization</span></div>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+  <!-- Resources Content (matching resources.html structure) -->
+  <div class="resources-container" id="cloud-resources" style="padding-top: 0;">
+
+    <section class="resource-category reveal">
+      <h2>📘 Official Cloud Documentation</h2>
+      <div class="resource-grid">
+        <a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">🌐</span>
+          <h3>AWS Documentation</h3>
+          <p>Official user guides, architecture reference, CLI docs, and service tutorials for Amazon Web Services.</p>
+          <span class="resource-tag tag-docs">Docs</span>
+          <span class="resource-link-hint">↗ Visit</span>
+        </a>
+        <a href="https://learn.microsoft.com/en-us/azure/" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">🔷</span>
+          <h3>Microsoft Azure Docs</h3>
+          <p>Architecture blueprints, Azure CLI guides, and cloud adoption framework documentation.</p>
+          <span class="resource-tag tag-docs">Docs</span>
+          <span class="resource-link-hint">↗ Visit</span>
+        </a>
+        <a href="https://cloud.google.com/docs" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">☁️</span>
+          <h3>Google Cloud Docs</h3>
+          <p>Guides for Compute Engine, GKE, Cloud Run, BigQuery, IAM, and GCP networking.</p>
+          <span class="resource-tag tag-docs">Docs</span>
+          <span class="resource-link-hint">↗ Visit</span>
+        </a>
+        <a href="https://kubernetes.io/docs/home/" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">☸️</span>
+          <h3>Kubernetes Docs</h3>
+          <p>Official documentation for container orchestration, cluster architecture, workloads, and kubectl.</p>
+          <span class="resource-tag tag-docs">Docs</span>
+          <span class="resource-link-hint">↗ Visit</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="resource-category reveal">
+      <h2>🎓 Free Cloud Courses & Hands-On Labs</h2>
+      <div class="resource-grid">
+        <a href="https://explore.skillbuilder.aws/" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">⚡</span>
+          <h3>AWS Skill Builder</h3>
+          <p>Free digital cloud courses, Cloud Practitioner Essentials, and interactive architecture labs.</p>
+          <span class="resource-tag tag-free">Free</span>
+          <span class="resource-link-hint">↗ Start</span>
+        </a>
+        <a href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">🧪</span>
+          <h3>Google Cloud Skills Boost</h3>
+          <p>Guided labs and skill badges covering Kubernetes, Terraform, Cloud Run, and serverless pipelines.</p>
+          <span class="resource-tag tag-practice">Practice</span>
+          <span class="resource-link-hint">↗ Practice</span>
+        </a>
+        <a href="https://roadmap.sh/devops" target="_blank" rel="noopener noreferrer" class="resource-card">
+          <span class="resource-card-icon">🗺️</span>
+          <h3>roadmap.sh – DevOps & Cloud</h3>
+          <p>Visual step-by-step learning paths for Linux, networking, containers, IaC, and cloud providers.</p>
+          <span class="resource-tag tag-cheatsheet">Roadmap</span>
+          <span class="resource-link-hint">↗ Explore</span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><span class="footer-name">P. Kalyan Ram</span> · Cloud Computing – Digital Library</p>
+    <p class="footer-tagline">Crafted from the Upside Down 👾</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

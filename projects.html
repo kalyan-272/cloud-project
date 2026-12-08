@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cloud Computing Projects – Architecture blueprints and upcoming cloud deployments.">
+  <title>Projects – Cloud Computing Digital Library</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+
+<body>
+
+  <!-- Christmas Lights -->
+  <div class="christmas-lights">
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+  </div>
+
+  <!-- Page Load Overlay -->
+  <div id="page-load-overlay" class="page-load-overlay">
+    <span class="wand-icon">🚀✨</span>
+  </div>
+
+  <!-- Background -->
+  <div id="magical-bg"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-badge" aria-hidden="true">☁️</span>
+      Digital Library
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cloud-computing.html">Cloud Computing</a></li>
+      <li class="nav-dropdown">
+        <a href="subjects.html" class="dropdown-trigger">
+          Subjects <span class="dropdown-arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="cloud-computing.html"><span>☁️ Cloud Computing</span><span class="dropdown-tag">New</span></a></li>
+          <li><a href="data-science/index.html"><span>📊 Data Science</span><span class="dropdown-tag archive">Archive</span></a></li>
+        </ul>
+      </li>
+      <li><a href="hackathon.html">Hackathon</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills Learn</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <a href="about.html" class="nav-profile-pic" title="About Me">
+      <img src="images/KALYAN.jpeg" alt="P. Kalyan Ram" id="nav-profile-img" style="display:block;">
+      <span id="nav-profile-emoji" style="display:none;">👤</span>
+    </a>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>🚀 Cloud Projects</h1>
+    <p>"Something is deploying… scalable architectures built for the cloud."</p>
+    <div class="divider"><span>⚡</span></div>
+  </section>
+
+  <!-- Active & Planned Cloud Projects -->
+  <div class="experiments-container" style="padding-bottom: 1rem;">
+    <div class="experiments-stats reveal">
+      <div class="stat-item">
+        <span class="stat-number">1</span>
+        <span class="stat-label">Live Portal</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">3</span>
+        <span class="stat-label">Cloud Blueprints</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">IaC + K8s</span>
+        <span class="stat-label">Focus Stack</span>
+      </div>
+    </div>
+
+    <div class="exp-card reveal" id="proj-1">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">1</div>
+          <div class="exp-card-title">Cloud & Data Science Digital Library <span class="exp-file-badge">LIVE</span></div>
+        </div>
+        <span class="status-pill ready">Active</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">WEB</span><span class="sub-text">Multi-subject Stranger Things themed digital library portal</span></div>
+        <div class="sub-part"><span class="sub-label">CORE</span><span class="sub-text">Cloud Computing syllabus, skills filter, career stream & preserved DS archive</span></div>
+      </div>
+    </div>
+
+    <div class="exp-card reveal" id="proj-2">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">2</div>
+          <div class="exp-card-title">Multi-Tier AWS VPC & Auto-Scaling Web App <span class="exp-file-badge">TERRAFORM</span></div>
+        </div>
+        <span class="status-pill upcoming">In Blueprint</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">NET</span><span class="sub-text">Public & private subnets across 2 Availability Zones with NAT Gateway</span></div>
+        <div class="sub-part"><span class="sub-label">APP</span><span class="sub-text">Application Load Balancer + Auto Scaling Group + Managed RDS</span></div>
+      </div>
+    </div>
+
+    <div class="exp-card reveal" id="proj-3">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">3</div>
+          <div class="exp-card-title">Serverless Event-Driven File Processor <span class="exp-file-badge">LAMBDA</span></div>
+        </div>
+        <span class="status-pill upcoming">In Blueprint</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">TRIG</span><span class="sub-text">S3 object upload triggers AWS Lambda metadata & thumbnail worker</span></div>
+        <div class="sub-part"><span class="sub-label">LOG</span><span class="sub-text">DynamoDB audit table + CloudWatch alerts</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coming Soon (Matching Original Projects Aesthetic) -->
+  <div class="coming-soon-wrapper" style="min-height: 42vh; padding-top: 2rem;">
+    <div class="coming-soon-icon">🚀</div>
+    <h2 class="coming-soon-title">More Deployments Incoming</h2>
+    <p class="coming-soon-text">
+      "The gate is opening… new cloud architectures and live labs are emerging from the Upside Down."
+    </p>
+    <div class="dots-container">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <a href="index.html" class="back-home-btn">← Back to Cloud Command</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><span class="footer-name">P. Kalyan Ram</span> · Cloud Computing – Digital Library</p>
+    <p class="footer-tagline">Crafted from the Upside Down 👾</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

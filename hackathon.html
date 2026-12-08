@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cloud Computing Hackathon – Challenge tracks, architecture blueprints, and submission playbook.">
+  <title>Hackathon – Cloud Computing Digital Library</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>">
+</head>
+
+<body>
+
+  <!-- Christmas Lights -->
+  <div class="christmas-lights">
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+    <div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div><div class="christmas-light"></div>
+  </div>
+
+  <!-- Page Load Overlay -->
+  <div id="page-load-overlay" class="page-load-overlay">
+    <span class="wand-icon">🏆✨</span>
+  </div>
+
+  <!-- Background -->
+  <div id="magical-bg"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-badge" aria-hidden="true">☁️</span>
+      Digital Library
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cloud-computing.html">Cloud Computing</a></li>
+      <li class="nav-dropdown">
+        <a href="subjects.html" class="dropdown-trigger">
+          Subjects <span class="dropdown-arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="cloud-computing.html"><span>☁️ Cloud Computing</span><span class="dropdown-tag">New</span></a></li>
+          <li><a href="data-science/index.html"><span>📊 Data Science</span><span class="dropdown-tag archive">Archive</span></a></li>
+        </ul>
+      </li>
+      <li><a href="hackathon.html" class="active">Hackathon</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills Learn</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <a href="about.html" class="nav-profile-pic" title="About Me">
+      <img src="images/KALYAN.jpeg" alt="P. Kalyan Ram" id="nav-profile-img" style="display:block;">
+      <span id="nav-profile-emoji" style="display:none;">👤</span>
+    </a>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>🏆 Cloud Hackathon</h1>
+    <p>"24 hours, one cluster, zero downtime — survive the Upside Down."</p>
+    <div class="divider"><span>⚡</span></div>
+  </section>
+
+  <!-- Hackathon Content -->
+  <div class="experiments-container">
+
+    <!-- Stats Bar -->
+    <div class="experiments-stats reveal">
+      <div class="stat-item">
+        <span class="stat-number">4</span>
+        <span class="stat-label">Cloud Tracks</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">AWS / GCP</span>
+        <span class="stat-label">Target Clouds</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">Ready</span>
+        <span class="stat-label">Hackathon Arena</span>
+      </div>
+    </div>
+
+    <!-- Interactive Playbook Tabs -->
+    <div class="code-runner-card reveal" data-tab-group style="margin-bottom: 2rem;">
+      <h2>⚡ Hackathon Command Playbook</h2>
+      <div class="runner-tabs">
+        <button class="runner-tab active" data-tab="tab-architecture">1. Architecture Checklist</button>
+        <button class="runner-tab" data-tab="tab-stack">2. Starter Cloud Stack</button>
+        <button class="runner-tab" data-tab="tab-judging">3. Judging Criteria</button>
+      </div>
+      <div class="tab-panel active" id="tab-architecture">
+        <div class="sub-parts" style="border-top: none; margin-top: 0; padding-top: 0;">
+          <div class="sub-part"><span class="sub-label">01</span><span class="sub-text">Diagram VPC, subnets, compute, and storage boundaries clearly</span></div>
+          <div class="sub-part"><span class="sub-label">02</span><span class="sub-text">Containerize services with Dockerfile & healthcheck endpoints</span></div>
+          <div class="sub-part"><span class="sub-label">03</span><span class="sub-text">Automate deployment using Terraform or GitHub Actions CI/CD</span></div>
+          <div class="sub-part"><span class="sub-label">04</span><span class="sub-text">Configure least-privilege IAM roles and environment secrets</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="tab-stack">
+        <div class="sub-parts" style="border-top: none; margin-top: 0; padding-top: 0;">
+          <div class="sub-part"><span class="sub-label">IAC</span><span class="sub-text">Terraform + AWS CloudFormation templates for rapid setup</span></div>
+          <div class="sub-part"><span class="sub-label">APP</span><span class="sub-text">Docker Compose / Cloud Run / AWS Lambda + API Gateway</span></div>
+          <div class="sub-part"><span class="sub-label">DB</span><span class="sub-text">Managed PostgreSQL (RDS), DynamoDB, or S3 Object Storage</span></div>
+          <div class="sub-part"><span class="sub-label">OPS</span><span class="sub-text">CloudWatch / Prometheus metrics + live health dashboard</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="tab-judging">
+        <div class="sub-parts" style="border-top: none; margin-top: 0; padding-top: 0;">
+          <div class="sub-part"><span class="sub-label">30%</span><span class="sub-text">Cloud Architecture, Scalability & High Availability Design</span></div>
+          <div class="sub-part"><span class="sub-label">25%</span><span class="sub-text">Working Live Deployment & Automation Quality</span></div>
+          <div class="sub-part"><span class="sub-label">25%</span><span class="sub-text">Security, IAM Hygiene & Cost Optimization</span></div>
+          <div class="sub-part"><span class="sub-label">20%</span><span class="sub-text">Innovation, Real-World Impact & Demo Clarity</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Track 1 -->
+    <div class="exp-card reveal" id="track-1">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">1</div>
+          <div class="exp-card-title">Track 01 – Serverless Disaster & Alert Grid <span class="exp-file-badge">SERVERLESS</span></div>
+        </div>
+        <span class="status-pill ready">Open Track</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">GOAL</span><span class="sub-text">Event-driven ingestion pipeline using Lambda, API Gateway & SNS</span></div>
+        <div class="sub-part"><span class="sub-label">DATA</span><span class="sub-text">Real-time telemetry stored in DynamoDB with S3 cold archive</span></div>
+        <div class="sub-part"><span class="sub-label">SCALE</span><span class="sub-text">Zero idle compute cost with automatic burst concurrency</span></div>
+      </div>
+    </div>
+
+    <!-- Track 2 -->
+    <div class="exp-card reveal" id="track-2">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">2</div>
+          <div class="exp-card-title">Track 02 – Zero-Downtime Microservices Arena <span class="exp-file-badge">KUBERNETES</span></div>
+        </div>
+        <span class="status-pill ready">Open Track</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">GOAL</span><span class="sub-text">Deploy multi-service app on K8s with HPA autoscaling</span></div>
+        <div class="sub-part"><span class="sub-label">CI/CD</span><span class="sub-text">Automated GitHub Actions build + rolling canary deployment</span></div>
+        <div class="sub-part"><span class="sub-label">OBS</span><span class="sub-text">Prometheus & Grafana latency/error-rate monitoring</span></div>
+      </div>
+    </div>
+
+    <!-- Track 3 -->
+    <div class="exp-card reveal" id="track-3">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">3</div>
+          <div class="exp-card-title">Track 03 – Cloud Security & FinOps Guardian <span class="exp-file-badge">SECURITY</span></div>
+        </div>
+        <span class="status-pill upcoming">Featured</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">GOAL</span><span class="sub-text">Scan cloud accounts for open S3 buckets, idle VMs & IAM risks</span></div>
+        <div class="sub-part"><span class="sub-label">IAC</span><span class="sub-text">Policy-as-code checks before Terraform apply</span></div>
+        <div class="sub-part"><span class="sub-label">COST</span><span class="sub-text">Automated right-sizing and budget threshold alerts</span></div>
+      </div>
+    </div>
+
+    <!-- Track 4 -->
+    <div class="exp-card reveal" id="track-4">
+      <div class="exp-card-header">
+        <div class="exp-card-title-area">
+          <div class="exp-number">4</div>
+          <div class="exp-card-title">Track 04 – Cloud + AI Inference Pipeline <span class="exp-file-badge">CLOUD AI</span></div>
+        </div>
+        <span class="status-pill upcoming">Featured</span>
+      </div>
+      <div class="sub-parts">
+        <div class="sub-part"><span class="sub-label">GOAL</span><span class="sub-text">Bridge Data Science & Cloud by serving ML models behind an API</span></div>
+        <div class="sub-part"><span class="sub-label">STACK</span><span class="sub-text">FastAPI + Docker container deployed to Cloud Run or ECS</span></div>
+        <div class="sub-part"><span class="sub-label">EDGE</span><span class="sub-text">Cached responses & rate limiting at the API edge</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><span class="footer-name">P. Kalyan Ram</span> · Cloud Computing – Digital Library</p>
+    <p class="footer-tagline">Crafted from the Upside Down 👾</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
